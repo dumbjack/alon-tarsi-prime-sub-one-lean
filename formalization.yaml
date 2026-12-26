@@ -1,23 +1,69 @@
-schema_version: "0.4"
-title: "Alon-Tarsi Conjecture for Order p - 1 (Glynn 2010)"
-authors:
-  - name: "洪浩淼 (Hong Haomiao)"
-    github: "dumbjack"
-license: "Apache-2.0"
-challenge_module: "Challenge"
-solution_module: "Solution"
-target_theorems:
-  - "EvenOddLatinSquares.alon_tarsi.variants.prime_sub_one"
-source_conjecture:
-  repository: "google-deepmind/formal-conjectures"
-  file: "FormalConjectures/Other/EvenOddLatinSquares.lean"
-  theorem: "EvenOddLatinSquares.alon_tarsi.variants.prime_sub_one"
-mathematical_provenance:
-  kind: "formalization-of-published-proof"
-  references:
-    - authors: "David G. Glynn"
-      title: "The conjectures of Alon-Tarsi and Rota in dimension prime minus one"
-      venue: "SIAM Journal on Discrete Mathematics 24 (2010), no. 2, 394-399"
+version: v0.4
+project:
+  name: Alon-Tarsi Conjecture for Order p - 1 (Glynn 2010)
+  description: For every prime p, the numbers of even and odd Latin squares of order p − 1 differ. This
+    Lean formalization follows Glynn’s polynomial argument.
+  authors:
+  - 洪浩淼 (Hong Haomiao)
+  license: Apache-2.0
+  responsible_maintainers:
+  - 洪浩淼 (Hong Haomiao)
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05B15
+  - 05A05
+sources:
+- title: The conjectures of Alon-Tarsi and Rota in dimension prime minus one
+  authors:
+  - David G. Glynn
+  location: https://doi.org/10.1137/090773751
+  type: paper
+  relationship: formalizes
+  note: SIAM Journal on Discrete Mathematics 24 (2010), no. 2, 394-399
+- title: Formal Conjectures, EvenOddLatinSquares
+  location: https://github.com/google-deepmind/formal-conjectures/blob/685248b9d6c7d694d8f07fa39723ebd7d4c32768/FormalConjectures/Other/EvenOddLatinSquares.lean
+  type: other
+  relationship: adapts
+  note: Reference Lean statement and Latin square definitions.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/685248b9d6c7d694d8f07fa39723ebd7d4c32768/FormalConjectures/Other/EvenOddLatinSquares.lean
+  relationship: adapts
+  note: Source of the Lean statement and notation for EvenOddLatinSquares.alon_tarsi.variants.prime_sub_one.
+status:
+  scope: For every prime p, the numbers of even and odd Latin squares of order p − 1 differ. This Lean
+    formalization follows Glynn’s polynomial argument.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
 automation:
-  level: "ai-assisted"
-  notes: "Lean 4 formalization authored with AI assistance; independently verified with Lean 4.36.0 and standard axioms only."
+  methods:
+  - method: agent
+    models:
+    - Gemini Neon
+    framework: Lean 4 proof development and debugging
+    tool_setup: Lean 4.36.0 with Mathlib, Lake and automated axiom checks.
+  notes: Hong Haomiao (洪浩淼, @dumbjack) directed the project and maintains this repository. Gemini Neon
+    generated and debugged the Lean proofs. Codex reviewed the submission metadata and ran automated checks.
+    No independent human review of the proof is claimed.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  notes: 'Recompiled Challenge and Solution with Lean 4.36.0. Compared fully printed target types and
+    checked each Solution theorem with #print axioms. The intentional placeholders in Challenge are outside
+    the solution audit.'
+alignment:
+  namespace: EvenOddLatinSquares
+  statements:
+  - source: FormalConjectures/Other/EvenOddLatinSquares.lean
+    lean: EvenOddLatinSquares.alon_tarsi.variants.prime_sub_one
+    module: Solution
+    status: complete
+fidelity:
+  divergences: The target statements match the named Formal Conjectures declarations. Supporting definitions
+    are local to the Lean project.

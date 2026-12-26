@@ -32,6 +32,10 @@ Working over $\mathbb{F}_p = \operatorname{ZMod} p$ for any prime $p$ and $n = p
 
 - D. G. Glynn, *The conjectures of Alon–Tarsi and Rota in dimension prime minus one*, SIAM J. Discrete Math. **24** (2010), no. 2, 394–399.
 
-## Author
+[Publication](https://doi.org/10.1137/090773751)
+
+## Contributions
 
 洪浩淼 (Hong Haomiao) ([@dumbjack](https://github.com/dumbjack))
+
+Hong Haomiao directed the project and maintains the repository. Gemini Neon generated and debugged the Lean proofs. Codex reviewed the metadata, recompiled the Lean files and checked the target signatures and axioms. The intentional placeholders in `Challenge.lean` specify the comparison targets.
