@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EvenOddLatinSquares.alon_tarsi.variants.prime_sub_one"
+  ],
+  "enable_nanoda": false
+}
